@@ -1,0 +1,79 @@
+{
+  "chunks": {
+    "testarea.txt": [],
+    "chunk_10.txt": [
+      {
+        "id": "tutorial",
+        "steps": [
+          {
+            "kind": "dialogue",
+            "text": "Where... am I? I don't recognize this place.",
+            "speaker": "Stella",
+            "character": "Stella",
+            "expression": "surprised"
+          },
+          {
+            "kind": "move",
+            "character": "lila",
+            "x": 5,
+            "y": 5,
+            "duration": 2.0
+          },
+          {
+            "kind": "dialogue",
+            "text": "Oh! I haven't seen you around here before. Are you all right?",
+            "speaker": "Lila",
+            "character": "Lila",
+            "expression": "happy"
+          },
+          {
+            "kind": "dialogue",
+            "text": "This place isn't marked on any map I know. You look completely lost.",
+            "speaker": "Lila",
+            "character": "Lila",
+            "expression": "neutral"
+          },
+          {
+            "kind": "dialogue",
+            "text": "My name is Lila. If you're willing, I'll show you the basics and help you get your bearings.",
+            "speaker": "Lila",
+            "character": "Lila",
+            "expression": "happy"
+          },
+          {
+            "kind": "dialogue",
+            "text": "Use WASD or the arrow keys to move. Press E near something to interact.",
+            "speaker": "Lila",
+            "character": "Lila",
+            "expression": "neutral"
+          },
+          {
+            "kind": "dialogue",
+            "text": "Press I or Tab for your inventory, Z/Enter/Space to advance dialogue, and Escape for the pause menu.",
+            "speaker": "Lila",
+            "character": "Lila",
+            "expression": "happy"
+          },
+          {
+            "kind": "dialogue",
+            "text": "One more thing: trouble can find you here. Let's try a small practice battle.",
+            "speaker": "Lila",
+            "character": "Lila",
+            "expression": "happy"
+          },
+          {
+            "kind": "trigger",
+            "code": "tutorial_battle"
+          },
+          {
+            "kind": "dialogue",
+            "text": "Good! If we stick together, maybe we'll figure out where you came from.",
+            "speaker": "Lila",
+            "character": "Lila",
+            "expression": "happy"
+          }
+        ]
+      }
+    ]
+  }
+}

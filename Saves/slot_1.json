@@ -1,0 +1,45 @@
+{
+  "slot": 1,
+  "chunk_file": "chunk_10.txt",
+  "map_file": "chunk_10.txt",
+  "player_x": 207.38,
+  "player_y": 240.05,
+  "player_facing": "e",
+  "play_time": 30.5,
+  "player_stats": {
+    "name": "Stella",
+    "type": "STAR",
+    "level": 1,
+    "hp": 52,
+    "max_hp": 60,
+    "stardust": 40,
+    "max_stardust": 40,
+    "atk": 14,
+    "def": 10,
+    "spd": 12,
+    "xp": 32,
+    "next_xp": 40,
+    "equipped_weapon": "starlight_wand",
+    "weapons": [
+      "starlight_wand"
+    ],
+    "outfits": [
+      "traveler",
+      "midnight",
+      "ember",
+      "forest"
+    ],
+    "equipped_outfit": "traveler",
+    "moves": [
+      {
+        "id": "star_bolt"
+      },
+      {
+        "id": "guard_pulse"
+      }
+    ],
+    "items": {}
+  },
+  "equipped_outfit": "traveler",
+  "saved_at": "2026-12-21 11:38"
+}

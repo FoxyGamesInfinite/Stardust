@@ -1,0 +1,62 @@
+{
+  "chunk_size": 16,
+  "start_chunk": "start_room.txt",
+  "chunks": {
+    "start_room.txt": {
+      "north": "north_field.txt",
+      "south": "south_beach.txt",
+      "east": "east_woods.txt",
+      "west": "west_ruins.txt"
+    },
+    "north_field.txt": {
+      "south": "start_room.txt",
+      "east": "northeast_meadow.txt",
+      "west": "northwest_cliff.txt"
+    },
+    "south_beach.txt": {
+      "north": "start_room.txt",
+      "east": "southeast_cove.txt",
+      "west": "southwest_dock.txt"
+    },
+    "east_woods.txt": {
+      "north": "northeast_meadow.txt",
+      "south": "southeast_cove.txt",
+      "west": "start_room.txt"
+    },
+    "west_ruins.txt": {
+      "north": "northwest_cliff.txt",
+      "south": "southwest_dock.txt",
+      "east": "start_room.txt"
+    },
+    "northwest_cliff.txt": {
+      "south": "west_ruins.txt",
+      "east": "north_field.txt"
+    },
+    "northeast_meadow.txt": {
+      "south": "east_woods.txt",
+      "west": "north_field.txt"
+    },
+    "southwest_dock.txt": {
+      "north": "west_ruins.txt",
+      "east": "south_beach.txt"
+    },
+    "southeast_cove.txt": {
+      "north": "east_woods.txt",
+      "west": "south_beach.txt"
+    },
+    "chunk_10.txt": {
+      "east": "lake.txt"
+    },
+    "lake.txt": {
+      "west": "chunk_10.txt",
+      "east": "house_chunk.txt",
+      "north": "testarea.txt"
+    },
+    "house_chunk.txt": {
+      "west": "lake.txt"
+    },
+    "testarea.txt": {
+      "south": "lake.txt"
+    }
+  }
+}
